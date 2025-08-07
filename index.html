@@ -1,45 +1,100 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculadora</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Site Pessoal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="calculator">
-    
-
-    <input type="text" id="display" disabled>
-
-    <div class="buttons">
-      <button class="gray" onclick="clearDisplay()">AC</button>
-      <button class="gray" onclick="appendValue('()')">()</button>
-      <button class="gray" onclick="appendValue('%')">%</button>
-      <button class="black" onclick="appendValue('/')">÷</button>
-
-      <button onclick="appendValue('7')">7</button>
-      <button onclick="appendValue('8')">8</button>
-      <button onclick="appendValue('9')">9</button>
-      <button class="black" onclick="appendValue('*')">×</button>
-
-      <button onclick="appendValue('4')">4</button>
-      <button onclick="appendValue('5')">5</button>
-      <button onclick="appendValue('6')">6</button>
-      <button class="black" onclick="appendValue('-')">−</button>
-
-      <button onclick="appendValue('1')">1</button>
-      <button onclick="appendValue('2')">2</button>
-      <button onclick="appendValue('3')">3</button>
-      <button class="black" onclick="appendValue('+')">+</button>
-
-      <button onclick="appendValue('0')">0</button>
-      <button onclick="appendValue('.')">,</button>
-      <button class="black" onclick="backspace()">⌫</button>
-      <button class="black" onclick="calculate()">=</button>
+    <header id="topo">
+        <h1 class = "título-site">Blog Pessoal</h1>
+        <nav class = "menu navegacao">
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#habilidades">Minhas Habilidades</a></li>
+                <li><a href="#perguntas">Perguntas Frequentes</a></li>
+            </ul>
+        </nav>
+    </header>
+<section id="destaque">
+    <h2 class = "subtitulo">Bem vindo ao meu site!</h2>
+    <p>Daqui em diante pode me chamar de Ana.</p>
+</section>
+<section id="sobre">
+    <h2>Sobre mim</h2>
+    <div class="sobre-conteudo">
+        <img src="https://i.ibb.co/s9qG6K2z/930d9e61-4ba3-43c4-bcb6-22cecc2c4e54.jpg" alt="Uma foto" class="imagem">
+        <p>Meu nome é Ana Paula Soares da Silva, tenho 17 anos e nasci em 30/03/2008.  
+        Sou católica, moro em Serra do Ramalho, Agrovila 10, Bahia, e atualmente estou no terceiro ano do ensino médio integrado ao curso técnico em informática.  
+        Minha cor favorita é azul.  
+        Meu sonho é ser perita criminal em Florianópolis e, no momento, estou desenvolvendo meu próprio site pessoal.</p>
     </div>
-  </div>
+</section>
 
-  <script src="script.js"></script>
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>Tenho curiosidade constante e facilidade para aprender coisas novas, o que me permite inovar e propor soluções criativas. Gosto de transformar ideias em projetos concretos, acompanhando cada etapa até alcançar resultados reais. Estou sempre buscando desafios que me façam crescer pessoal e profissionalmente!</p>
+</section>
+
+<section id="servicos">
+    <h2>Serviços</h2>
+    <ul>
+        <li>Produção de conteúdo para blogs e redes sociais </li>
+        <li>Organização de eventos escolares</li>
+        <li>Apoio em projetos de pesquisa  </li>
+        <li>Orientação para quem quer seguir carreira em perícia criminal</li>
+    </ul>
+</section>
+
+<section id="habilidades">
+    <h2>Minhas Habilidades</h2>
+    <ul>
+        <li>Comunicação</li>
+        <li>Criatividade</li>
+        <li>Aprendizado rápido</li>
+        <li>Liderança</li>
+        <li>Pensamento crítico</li>
+    </ul>
+</section>
+
+<section id="perguntas">
+    <h2>Perguntas Frequentes</h2>
+    <ul>
+        <li>Qual seu nome e idade?</li>
+        <li>Onde você mora?</li>
+        <li>Por que escolheu a área de perícia criminal?</li>
+        <li>Livro ou filmes/séries?</li>
+        <li>Sua altura?</li>
+    </ul>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <form action="#" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome"><br><br>
+
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem"></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<section id="whatsapp">
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="https://wa.me/5577991881563" target="_blank" class="botao-whatsapp"> Fale conosco pelo Whatsapp</a>
+    </div>
+</section>
+<footer id="rodape">
+    <p>&copy; 2025 Meu Site. Todos os direitos reservados.</p>
+<footer>
+
 </body>
 </html>
